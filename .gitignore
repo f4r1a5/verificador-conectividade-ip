@@ -1,0 +1,9 @@
+# Arquivos compilados do Java
+*.class
+
+# Configurações de IDE
+.idea/
+.Geany/
+
+# Arquivos temporários
+*.log
